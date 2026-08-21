@@ -1,0 +1,23 @@
+{
+  "name": "academic-maths-promo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Remotion project for a 15-second vertical academic maths promo video",
+  "scripts": {
+    "start": "remotion studio",
+    "build": "remotion render AcademicMathsPromo out/academic-maths-promo.mp4",
+    "still": "remotion still AcademicMathsPromo out/academic-maths-promo.png",
+    "upgrade": "remotion upgrade"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "^4.0.230",
+    "@remotion/cli": "^4.0.230"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.1",
+    "@types/react-dom": "^18.3.1",
+    "typescript": "^5.5.4"
+  }
+}
