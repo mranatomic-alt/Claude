@@ -2,12 +2,33 @@ import "./index.css";
 import { Composition } from "remotion";
 import { HelloWorld, myCompSchema } from "./HelloWorld";
 import { Logo, myCompSchema2 } from "./HelloWorld/Logo";
+import { PromoVideo, promoVideoSchema } from "./PromoVideo";
 
 // Each <Composition> is an entry in the sidebar!
 
 export const RemotionRoot: React.FC = () => {
   return (
     <>
+      <Composition
+        id="AcademicMathsPromo"
+        component={PromoVideo}
+        durationInFrames={360} // 15 segundos
+        fps={24}
+        width={1080}
+        height={1920} // Formato vertical 9:16
+        schema={promoVideoSchema}
+        defaultProps={{
+          title: "Master Mathematics",
+          subtitle: "Build real confidence in numbers",
+          featuresHeading: "What we teach",
+          statValue: 1000,
+          statSuffix: "+",
+          statLabel: "Students taught",
+          ctaText: "Enroll Today",
+          ctaSubtext: "Classes starting soon",
+        }}
+      />
+
       <Composition
         // You can take the "id" to render a video:
         // npx remotion render HelloWorld
